@@ -1,6 +1,6 @@
-message = "Привет!"
+message = "Привет, как дела?"
 print(message)
 
-result = 2 + 2
+result = 3 + 2
 print (result)
 
